@@ -265,7 +265,13 @@ Open to graduates in Computer Engineering, Communications Engineering, and Compu
 
 ### Who may apply
 
-Technical Interview Applicants with a minimum grade of Good or higher are welcome from Interview with the tectinical committee; the following disciplines: 1 Interpersonal Interview - Computer Engineering Candidates who pass the technical interview are - Architecture Engineers invited to this final stage. - Urban Planner Engineers - Civil Engineers - Geologists - Petroleum Engineer
+Applicants with a minimum grade of Good or higher are welcome from the following disciplines:
+Computer Engineering
+Architecture Engineers
+Urban Planner Engineers
+Civil Engineers
+Geologists
+Petroleum Engineer
 
 ## 18. ERP Consulting
 
@@ -278,7 +284,7 @@ Technical Interview Applicants with a minimum grade of Good or higher are welcom
 
 ### Who may apply
 
-Accounting Associates — 2 SAP Certified Application Associate - SAP S/4HANA Sales Upskilling — Applicants must have a first degree from a recognized university or institution of higher education or provide documentation indicating that they will earn such a first degree before enrolment in the 9-month program.
+Applicants must have a first degree from a recognized university or institution of higher education or provide documentation indicating that they will earn such a first degree before enrolment in the 9-month program.
 
 ## 19. Architecture, Engineering and Construction Informatics
 
@@ -384,7 +390,7 @@ All University Graduates may apply with minimum grade: Good
 
 ### Who may apply
 
-Interview with the technical committee. Open to university graduates with a minimum graduation grade of Good 04 Interpersonal Interview or higher. Prefer graduates in Computer Engineering, Computer Science, Candidates who pass the technical interview are and related disciplines invited to this final stage.
+Open to university graduates with a minimum graduation grade of Good or higher. Prefer graduates in Computer Engineering, Computer Science, and related disciplines.
 
 ## 27. Full-Stack Web Development & UI Engineering with AI Integration
 
