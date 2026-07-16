@@ -1,6 +1,9 @@
 # نتائج القبول في مسارات ITI
 
-🇬🇧 [English Version](README.md)
+<p align="center">
+  <strong>🌐 اللغة / Language</strong><br>
+  <a href="README.md">🇬🇧 English</a> · <a href="README.ar.md">🇸🇦 العربية</a>
+</p>
 
 > تاريخ التوليد: 2026-07-16
 

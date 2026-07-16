@@ -1,6 +1,9 @@
 # ITI Track Eligibility Results
 
-🇸🇦 [Arabic Version](README.ar.md)
+<p align="center">
+  <strong>🌐 Language</strong><br>
+  <a href="README.md">🇬🇧 English</a> · <a href="README.ar.md">🇸🇦 العربية</a>
+</p>
 
 > Generated: 2026-07-16
 
